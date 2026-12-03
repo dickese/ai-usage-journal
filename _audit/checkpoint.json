@@ -1,0 +1,59 @@
+{
+  "phase": "06",
+  "weeks": {
+    "2026-W43": {
+      "primary": 5,
+      "entries": 6,
+      "status": "đã kết xuất"
+    },
+    "2026-W44": {
+      "primary": 26,
+      "entries": 28,
+      "status": "đã kết xuất"
+    },
+    "2026-W45": {
+      "primary": 25,
+      "entries": 27,
+      "status": "đã kết xuất"
+    },
+    "2026-W46": {
+      "primary": 1,
+      "entries": 2,
+      "status": "đã kết xuất"
+    },
+    "2026-W47": {
+      "primary": 0,
+      "entries": 0,
+      "status": "không có dữ liệu"
+    },
+    "2026-W48": {
+      "primary": 42,
+      "entries": 37,
+      "status": "đã kết xuất"
+    },
+    "2026-W49": {
+      "primary": 3,
+      "entries": 2,
+      "status": "đã kết xuất"
+    }
+  },
+  "incomplete": {
+    "primary_unreadable": [
+      "01a18011-c7d2-79b2-96a9-a2cdd976df38",
+      "01a1b93e-8e3c-7972-bd5d-0fa88831f597",
+      "01a20449-9a3b-7233-b034-25e67f66ae06",
+      "01a2045c-fff6-78a0-9a8e-fc1f8eef3791",
+      "01a2047d-bc8e-7802-9b0c-e01db7c29906",
+      "01a2049d-aaa2-72f0-bd76-14a2e4169c20",
+      "01a2075b-978b-7fa0-99ea-84806440c004",
+      "01a20791-6485-73c2-9ece-13f72ac50068",
+      "01a207c1-4c7c-7653-bb74-e1cb6da8b894",
+      "01a2081b-d727-7ac1-9337-d6314e011eee",
+      "01a209a9-174d-7cc0-84ae-c6a1cf00f8b7",
+      "01a209e9-9a86-7121-9650-12a5fa3db0ce"
+    ],
+    "subagents_not_individually_audited": 281,
+    "invalid_refs_removed": []
+  },
+  "review": "PASS_WITH_NOTES cho mẫu độc lập sau khi sửa cách dẫn SQLite."
+}
