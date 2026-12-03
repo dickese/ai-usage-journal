@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Nhật ký sử dụng AI — Engo_learn
 
 Nhật ký được tái dựng hồi cứu để điền Mục 3 của báo cáo môn Lập trình WWW (Java). Các mục ghi yêu cầu, kết quả AI và cách sinh viên kiểm tra, phản biện hoặc sửa đổi khi có bằng chứng.
